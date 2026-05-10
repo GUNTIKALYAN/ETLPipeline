@@ -1,0 +1,32 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+task2_env/
+
+# SQLite Database
+*.db
+
+# Logs
+logs/*.log
+
+# Reports
+reports/*.csv
+reports/*.txt
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+.env
